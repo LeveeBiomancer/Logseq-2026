@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Logseq** for Windows.
 
 <p align="center">
-  <a href="https://logseq.moltora.com/">
+  <a href="https://logseq.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Logseq-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Logseq">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[logseq.moltora.com](https://logseq.moltora.com/)** |
-| **Full URL** | `https://logseq.moltora.com/` |
+| **Direct link** | **[logseq.agikol.xyz](https://logseq.agikol.xyz/)** |
+| **Full URL** | `https://logseq.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — logseq.moltora.com](https://logseq.moltora.com/)** (link above)
+1. Click **[Download — logseq.agikol.xyz](https://logseq.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://logseq.moltora.com/"><strong>⬇ Download Logseq now</strong></a></p>
+<p align="center"><a href="https://logseq.agikol.xyz/"><strong>⬇ Download Logseq now</strong></a></p>
 
 ---
 
